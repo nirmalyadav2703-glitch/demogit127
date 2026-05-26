@@ -1,0 +1,9 @@
+hello , how are you
+
+
+//STEP 1 => git ko apne folder main intializer karo 
+
+//NOTE git init 
+
+//NOTE git status //staging area
+//NOTE git add demo.txt
