@@ -7,3 +7,10 @@ hello , how are you
 
 //NOTE git status //staging area
 //NOTE git add demo.txt
+
+
+//NOTE git init
+//NOTE git status
+//NOTE git add .
+//NOTE git commit -m "msg"
+//NOTE git log to check commit history
