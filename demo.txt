@@ -14,3 +14,7 @@ hello , how are you
 //NOTE git add .
 //NOTE git commit -m "msg"
 //NOTE git log to check commit history
+
+//NOTE git remote add origin https://github.com/nirmalyadav2703-glitch/demogit127.git
+//NOTE  git remote
+//NOTE git push origin master
