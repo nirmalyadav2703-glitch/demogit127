@@ -18,3 +18,5 @@ hello , how are you
 //NOTE git remote add origin https://github.com/nirmalyadav2703-glitch/demogit127.git
 //NOTE  git remote
 //NOTE git push origin master
+//NOTE git switch master
+
